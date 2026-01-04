@@ -1,0 +1,111 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #D5EDFE;
+}
+
+h1 {
+  color: #333;
+  text-align: center;
+}
+
+form {
+  margin: 10px auto;
+  max-width: 400px;
+  padding: 7px;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 5px 12px;
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.botones {
+  text-align: center;
+}
+
+.eliminar-boton {
+  background-color: #FF0000;
+}
+
+#mostrar-contenido {
+  margin: 40px auto;
+  max-width: 900px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  height: 500px;
+  width: 3000px;
+  
+}
+
+#mostrar-contenido h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+#mostrar-contenido table {
+  width: 100%;
+}
+
+#mostrar-contenido table td {
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+}
+
+#mostrar-contenido table td:first-child {
+  font-weight: bold;
+}
+
+#mostrar-contenido table td:last-child {
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  /* Estilos para pantallas pequeñas */
+  
+  .ventana {
+    padding: 7px;
+  }
+  
+  form {
+    padding: 10px;
+  }
+  
+  #mostrar-contenido {
+    padding: 10px;
+  }
+  
+  #mostrar-contenido table td {
+    padding: 5px;
+  }
+  
+  #mostrar-contenido table td:first-child {
+    width: 20%;
+  }
+}

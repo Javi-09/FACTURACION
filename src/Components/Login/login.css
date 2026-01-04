@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap');
+*	{
+	margin: 0;
+	padding:0;
+	box-sizing: border-box;
+	font-family: Arial,Helvetica,sans-serif;
+
+}
+body{
+	background-color: #D5EDFE;	
+}
+.titulo{
+	text-align: center;
+	padding: 25px;
+	color: black;
+	font-family: 'Abril Fatface', cursive;
+}
+.ContainerLogin{
+	display: flex;
+	height: 500px;
+	width: 1000px;
+	box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+	margin: auto;
+	margin-top:40px;
+	margin-bottom: 70px;
+}
+.info{
+	background-image: url("../Login/login.jpg");
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	padding: 110px 60px;
+	width: 50%;
+}
+.form{
+	padding: 100px 25px;
+	width: 50%;
+	text-align: center;
+	background-color: #fff;
+}
+.write{
+	outline: none;
+	border-color: #097EF6;
+	border-width: 0px 0px 0px 5px;
+	border-style: solid;
+	padding: 15px 35px;
+	margin-bottom: 20px;
+	background-color: white;
+}
+.button1{
+	background-color: #097EF6;
+	padding: 12px;
+	border:0;
+	color: #fff;
+	font-size: 15px;
+	text-transform: uppercase;
+	border-radius: 19px;
+	margin: 10px;
+}
+
+.contenedor{
+    width: 100%;
+    padding: 15px;
+}
+.formulario{
+    background: white;
+    margin-top: 150px;
+    padding: 3px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+h1{
+    text-align: center;
+    color: #56AEEB;
+    font-size: 30px;
+}
+.input{
+    font-size: 15px;
+    width: 82%;
+    padding: 10px;
+    border: none;
+}
+.input-contenedor{
+    margin-bottom: 15px;
+    border: 1px solid #aaa;
+}
+.icon{
+    min-width: 50px;
+    text-align: center;
+    color: #999;
+}
+.button{
+    border: none;
+    width: 100%;
+    color: white;
+    font-size: 20px;
+    background:  #56AEEB;
+    padding: 15px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.button:hover{
+    background: cadetblue;
+}
+p{
+    text-align: center;
+    font-size: 12px;
+}
+.link{
+    text-decoration: none;
+      color: white;
+    font-weight: 600;
+}
+.link:hover{
+     color: cadetblue;
+}
+@media(min-width:768px)
+{
+    .formulario{
+        margin: auto;
+        width: 500px;
+        margin-top: 150px;
+        border-radius: 2%;
+    }
+}
